@@ -1,0 +1,9 @@
+* Properties
+** ~.id~
+   :PROPERTIES:
+   :CUSTOM_ID: hello
+   :END:
+   Symbols have identifiers which are stable between runs with same input, which
+   can be useful for debugging. The [[file:CLI flags.org::*~-uniqid~][~-uniqid~]] CLI flag toggles printing ids next
+   to symbols.
+* Related

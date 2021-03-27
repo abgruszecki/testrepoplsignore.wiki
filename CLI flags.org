@@ -1,0 +1,5 @@
+#+title: CLI flags
+
+* Debugging flags
+** ~-uniqid~
+   Toggles printing [[file:Symbol.org::*~.id~][~Symbol#id~]] when a symbol is printed. [[file:Symbol.org::#hello][.id]]
